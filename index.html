@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>Loop AI Hospital Network Assistant</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Loop AI Hospital Network Assistant</h1>
+    <div id="mic-button" class="mic">
+      🎤
+    </div>
+    <p id="mic-label">Start Conversation</p>
+
+    <div id="transcript" style="display:none;"></div>
+    <audio id="responseAudio" controls style="display:none;"></audio>
+
+    <!-- Simple text query fallback -->
+    <div class="text-query">
+      <input id="textQuery" placeholder='Type "Tell me 3 hospitals around Bangalore."'/>
+      <button id="sendText">Send</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
